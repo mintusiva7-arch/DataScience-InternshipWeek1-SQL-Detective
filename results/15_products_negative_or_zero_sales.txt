@@ -1,0 +1,23 @@
+Query: 15_products_negative_or_zero_sales.sql | Rows: 20 | Execution time: 10040.00 ms
+--------------------------------------------------------------------------------
+stock_code                        description  valid_units_sold  net_quantity  net_revenue  cancellation_count
+     20852                         given away                 0        -18800         0.00                   0
+     22126                         given away                 0        -16400         0.00                   0
+     23005   TRAVEL CARD WALLET I LOVE LONDON              4733        -14468      2126.13                   1
+     23003    TRAVEL CARD WALLET VINTAGE ROSE               542         -8516       226.20                   0
+     10120                       DOGGY RUBBER               664         -8366       136.44                   1
+    72140F   HAPPY ANNIVERSARY CANDLE LETTERS               175         -5193        69.18                   0
+        C3                Unknown Description                 0         -4999         0.00                   0
+   72024HC                Unknown Description                 0         -3669         0.00                   0
+     16235 RECYCLED PENCIL WITH RABBIT ERASER              5827         -3306      1306.02                   4
+    79323W                WHITE CHERRY LIGHTS              3004         -3050     11627.62                 124
+         D                           Discount               196         -2868    -12879.63                 146
+    47504G          ENGLISH ROSE TAPE MEASURE               266         -2851       365.56                   1
+    47504F                 ENGLISH ROSE TORCH               527         -2389       196.46                   0
+     23059                  Thrown away-rusty                 0         -2376         0.00                   0
+     35015                JACOBS LADDER SMALL              2072         -2291       134.08                   0
+   79323GR                GREEN CHERRY LIGHTS               532         -2014      2040.86                  37
+     84016         FLAG OF ST GEORGE CAR FLAG              1004         -1959      3741.37                   5
+    79323B                BLACK CHERRY LIGHTS               242         -1804         8.50                  51
+   79323LP           LIGHT PINK CHERRY LIGHTS              1433         -1651      5778.39                  59
+     23270    SET OF 2 CERAMIC PAINTED HEARTS              1174         -1616      1637.62                   1

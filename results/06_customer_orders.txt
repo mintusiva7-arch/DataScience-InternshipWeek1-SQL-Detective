@@ -1,8 +1,0 @@
-customer_id | customer_name | total_orders
-----------------------------------------------------------------------
-1 | Arjun Kumar | 3
-2 | Priya Sharma | 2
-3 | Rahul Reddy | 2
-6 | Ananya Rao | 1
-4 | Sneha Patel | 1
-5 | Vikram Singh | 1

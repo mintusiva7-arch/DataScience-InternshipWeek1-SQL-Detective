@@ -1,0 +1,5 @@
+Query: 13_repeat_customer_analysis.sql | Rows: 2 | Execution time: 1377.20 ms
+--------------------------------------------------------------------------------
+ customer_segment  customer_count  customer_share_pct  total_orders  segment_revenue  revenue_share_pct
+  Repeat Customer            4255               72.39         35346      16814531.69              96.78
+One-Time Customer            1623               27.61          1623        560272.56               3.22

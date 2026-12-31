@@ -1,0 +1,4 @@
+Query: 12_average_order_value.sql | Rows: 1 | Execution time: 2617.51 ms
+--------------------------------------------------------------------------------
+ total_valid_orders  total_revenue  average_order_value  min_order_value  max_order_value  avg_items_per_order  avg_units_per_order
+              40077    20476260.43               510.92             0.19         168469.6                25.15               279.59

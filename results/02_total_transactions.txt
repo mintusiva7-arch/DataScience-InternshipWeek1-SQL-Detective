@@ -1,0 +1,4 @@
+Query: 02_total_transactions.sql | Rows: 1 | Execution time: 2233.56 ms
+--------------------------------------------------------------------------------
+ total_line_items  total_distinct_invoices  valid_line_items  valid_orders  cancelled_invoices  service_or_fee_items
+          1033036                    53628           1007913         40077                8292                  5712

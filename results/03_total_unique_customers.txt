@@ -1,0 +1,4 @@
+Query: 03_total_unique_customers.sql | Rows: 1 | Execution time: 1893.72 ms
+--------------------------------------------------------------------------------
+ unique_identified_customers  identified_orders  guest_orders  identified_revenue  guest_revenue  identified_revenue_pct
+                        5878              36969          3108         17374804.25     3101456.18                   84.85

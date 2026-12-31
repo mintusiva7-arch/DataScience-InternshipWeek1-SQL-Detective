@@ -1,0 +1,13 @@
+Query: 11_top_10_customers_by_spending.sql | Rows: 10 | Execution time: 2590.31 ms
+--------------------------------------------------------------------------------
+customer_id        country  total_orders  total_units  total_spent  avg_order_value
+      18102 United Kingdom           145       181645    580987.04          4006.81
+      14646    Netherlands           151       367193    528602.52          3500.68
+      14156           EIRE           156       164325    313437.62          2009.22
+      14911           EIRE           398       147972    291420.81           732.21
+      17450 United Kingdom            51        83914    244784.25          4799.69
+      13694 United Kingdom           143       188201    195640.69          1368.12
+      17511 United Kingdom            60       117174    172132.87          2868.88
+      16446 United Kingdom             2        80997    168472.50         84236.25
+      16684 United Kingdom            55       104810    147142.77          2675.32
+      12415      Australia            28        91447    144458.37          5159.23

@@ -1,0 +1,6 @@
+Query: 09_yearly_revenue_comparison.sql | Rows: 3 | Execution time: 2656.88 ms
+--------------------------------------------------------------------------------
+ invoice_year  annual_revenue  total_orders  unique_customers  units_sold  avg_order_value  yoy_revenue_growth_pct
+         2009       822483.95          1682               955      425461           488.99                     NaN
+         2010      9833100.41         19994              4231     5565285           491.80                 1095.54
+         2011      9820676.07         18401              4219     5214402           533.70                   -0.13

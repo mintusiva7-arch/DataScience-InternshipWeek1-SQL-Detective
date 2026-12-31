@@ -1,0 +1,13 @@
+Query: 05_top_10_best_selling_products.sql | Rows: 10 | Execution time: 5555.91 ms
+--------------------------------------------------------------------------------
+stock_code                        description  units_sold  order_count  total_revenue  avg_unit_price
+     84077  WORLD WAR 2 GLIDERS ASSTD DESIGNS      106139         1019       24445.61            0.28
+    85099B         JUMBO BAG RED WHITE SPOTTY       97176         4013      182680.98            2.35
+     21212   PACK OF 72 RETRO SPOT CAKE CASES       94884         3118       51825.15            0.71
+    85123A WHITE HANGING HEART T-LIGHT HOLDER       94719         5464      261168.73            3.14
+     22197             POPCORN HOLDER , SMALL       88499         2322       79520.20            1.03
+     23843        PAPER CRAFT , LITTLE BIRDIE       80995            1      168469.60            2.08
+     84879      ASSORTED COLOUR BIRD ORNAMENT       80082         2807      129324.49            1.86
+     23166     MEDIUM CERAMIC TOP STORAGE JAR       78033          247       81700.92            1.47
+     17003                 BROCADE RING PURSE       70369          456       14766.42            0.30
+     21977 PACK OF 60 PINK PAISLEY CAKE CASES       56061         1993       28081.73            0.71

@@ -1,0 +1,4 @@
+Query: 04_total_products_sold.sql | Rows: 1 | Execution time: 10692.79 ms
+--------------------------------------------------------------------------------
+ total_catalog_skus  active_sold_skus  total_units_sold  avg_selling_unit_price
+               5131              4745          11205148                    4.07

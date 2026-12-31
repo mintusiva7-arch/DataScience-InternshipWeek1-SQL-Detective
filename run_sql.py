@@ -1,30 +1,49 @@
+"""CLI runner to execute analytical SQL queries against database/analytics.db."""
 
-import sqlite3
-import sys
+from __future__ import annotations
+
+import argparse
 from pathlib import Path
 
-project = Path(__file__).parent
+from src.database_manager import DatabaseManager
+from src.utils import DATABASE_PATH, PROJECT_ROOT, RESULTS_DIR
 
-if len(sys.argv) != 2:
-    print("Usage: python run_sql.py sql/query_file.sql")
-    sys.exit(1)
 
-sql_file = project / sys.argv[1]
-database = project / "database" / "bookstore.db"
+def run_sql_file(sql_file: Path, limit: int = 50, save_output: bool = False) -> None:
+    """Execute a SQL file in read-only mode and print formatted results."""
+    resolved_sql = sql_file if sql_file.is_absolute() else (PROJECT_ROOT / sql_file)
+    if not resolved_sql.exists():
+        raise FileNotFoundError(f"SQL file not found: {resolved_sql}")
 
-connection = sqlite3.connect(database)
+    db = DatabaseManager(DATABASE_PATH)
+    if not db.exists():
+        raise FileNotFoundError(
+            "Analytics database not found. Run 'python setup_database.py' first."
+        )
 
-try:
-    query = sql_file.read_text(encoding="utf-8")
-    cursor = connection.execute(query)
+    sql_text = resolved_sql.read_text(encoding="utf-8")
+    df, elapsed_ms = db.execute_readonly_query(sql_text, max_rows=limit)
 
-    columns = [description[0] for description in cursor.description]
+    header = f"Query: {resolved_sql.name} | Rows: {len(df)} | Execution time: {elapsed_ms:.2f} ms"
+    table_str = df.to_string(index=False) if not df.empty else "(0 rows returned)"
+    output = f"{header}\n{'-' * 80}\n{table_str}\n"
+    print(output)
 
-    print(" | ".join(columns))
-    print("-" * 70)
+    if save_output:
+        RESULTS_DIR.mkdir(parents=True, exist_ok=True)
+        out_file = RESULTS_DIR / f"{resolved_sql.stem}.txt"
+        out_file.write_text(output, encoding="utf-8")
+        print(f"Saved output to {out_file}")
 
-    for row in cursor.fetchall():
-        print(" | ".join(str(value) for value in row))
 
-finally:
-    connection.close()
+def main() -> None:
+    parser = argparse.ArgumentParser(description="Execute a read-only SQL query file.")
+    parser.add_argument("sql_path", type=Path, help="Path to the .sql file to execute.")
+    parser.add_argument("--limit", type=int, default=50, help="Max rows to print (default: 50).")
+    parser.add_argument("--save", action="store_true", help="Save output to results/<query>.txt.")
+    args = parser.parse_args()
+    run_sql_file(args.sql_path, limit=args.limit, save_output=args.save)
+
+
+if __name__ == "__main__":
+    main()

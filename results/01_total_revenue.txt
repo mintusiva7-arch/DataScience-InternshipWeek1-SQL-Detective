@@ -1,0 +1,4 @@
+Query: 01_total_revenue.sql | Rows: 1 | Execution time: 714.72 ms
+--------------------------------------------------------------------------------
+ valid_sales_revenue  cancelled_revenue  adjustment_revenue  net_revenue  cancellation_impact_pct
+         20476260.43        -1462050.61          -158676.14  18855533.68                     7.14

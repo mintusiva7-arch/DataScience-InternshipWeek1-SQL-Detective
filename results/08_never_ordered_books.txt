@@ -1,3 +1,0 @@
-book_id | title | category | price
-----------------------------------------------------------------------
-109 | Cloud Computing | Technology | 750.0

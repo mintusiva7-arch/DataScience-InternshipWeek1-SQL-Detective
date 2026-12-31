@@ -1,0 +1,8 @@
+Query: 10_customer_purchase_frequency.sql | Rows: 5 | Execution time: 1927.05 ms
+--------------------------------------------------------------------------------
+frequency_tier  customer_count  tier_revenue  avg_customer_spend
+       1 order            1623     560272.56              345.21
+    2-3 orders            1608    1599996.63              995.02
+    4-6 orders            1126    1883135.12             1672.41
+   7-10 orders             645    2025453.66             3140.24
+    11+ orders             876   11305946.28            12906.33
