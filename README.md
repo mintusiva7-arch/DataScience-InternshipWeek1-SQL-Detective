@@ -22,7 +22,7 @@ DataScience_InternshipWeek1_SQL_Detective/
 │   ├── 04_category_revenue.sql
 │   ├── 05_top_selling_books.sql
 │   ├── 06_customer_orders.sql
-│   ├── 07_average_order_value.sql
+│   ├── 07_order_value.sql
 │   ├── 08_never_ordered_books.sql
 │   ├── 09_monthly_revenue.sql
 │   └── 10_customer_spending_rank.sql
@@ -70,7 +70,7 @@ The output files are available in the `results/` directory:
 - `04_category_revenue.txt`
 - `05_top_selling_books.txt`
 - `06_customer_orders.txt`
-- `07_average_order_value.txt`
+- `07_order_value.txt`
 - `08_never_ordered_books.txt`
 - `09_monthly_revenue.txt`
 - `10_customer_spending_rank.txt`
