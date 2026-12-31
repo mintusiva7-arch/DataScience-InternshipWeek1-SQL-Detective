@@ -1,2 +1,4 @@
-# No external dependencies required
-# Uses Python standard library: sqlite3, sys, pathlib
+
+streamlit==1.50.0
+pandas==1.5.3
+plotly==6.8.0
