@@ -44,7 +44,6 @@ DataScience_InternshipWeek1_SQL_Detective/
 9. Ranked customers using the SQL RANK() window function.
 
 ## Key Business Insights
-## Key Business Insights
 
 The SQL analysis produced the following business insights:
 
