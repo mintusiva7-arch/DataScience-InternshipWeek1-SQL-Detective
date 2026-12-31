@@ -44,13 +44,37 @@ DataScience_InternshipWeek1_SQL_Detective/
 9. Ranked customers using the SQL RANK() window function.
 
 ## Key Business Insights
-- Rahul Reddy was the highest-spending customer, spending ₹4,050.
-- Cloud Computing had zero sales.
-- Technology generated the highest category revenue of ₹9,200.
-- Machine Learning and Python Programming were the top-selling books, with 4 units each.
-- Arjun Kumar placed the highest number of orders (3).
-- The highest-value order was ₹2,300.
-- December 2026 generated ₹13,850 in revenue from 10 orders.
+## Key Business Insights
+
+The SQL analysis produced the following business insights:
+
+| Analysis | Finding |
+|---|---|
+| Best Customer | Rahul Reddy – ₹4,050 total spending |
+| Slowest-Selling Book | Cloud Computing – 0 units sold |
+| Highest Revenue Category | Technology – ₹9,200 |
+| Top-Selling Books | Machine Learning and Python Programming – 4 units each |
+| Most Frequent Customer | Arjun Kumar – 3 orders |
+| Highest-Value Order | Order 1008 – ₹2,300 |
+| Never-Ordered Books | Cloud Computing |
+| Monthly Revenue | December 2026 – ₹13,850 |
+| Customer Spending Rank | Rahul Reddy ranked first |
+
+### Query Execution Results
+
+All nine SQL analysis queries were executed successfully using the Python SQLite runner.
+
+The output files are available in the `results/` directory:
+
+- `02_best_customers.txt`
+- `03_slowest_books.txt`
+- `04_category_revenue.txt`
+- `05_top_selling_books.txt`
+- `06_customer_orders.txt`
+- `07_average_order_value.txt`
+- `08_never_ordered_books.txt`
+- `09_monthly_revenue.txt`
+- `10_customer_spending_rank.txt`
 
 ## How to Run the Project
 
