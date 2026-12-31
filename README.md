@@ -192,9 +192,24 @@ python -m pytest -v
 
 ---
 
-## Screenshots
+## Dashboard Screenshots
 
-Dashboard screenshots can be stored in the `screenshots/` directory for portfolio documentation.
+Explore the interactive Retail Sales Analytics Platform through these dashboard previews.
+
+### 1. Executive Overview
+![Dashboard Overview](screenshots/dashboard-overview.png)
+
+### 2. Sales Analytics
+![Sales Analytics](screenshots/sales-analytics.png)
+
+### 3. Customer Analytics & RFM Segmentation
+![Customer Analytics](screenshots/customer-analytics.png)
+
+### 4. Geographic Analytics
+![Geographic Analytics](screenshots/geographic-analytics.png)
+
+### 5. SQL Explorer
+![SQL Explorer](screenshots/sql-explorer.png)
 
 ---
 
