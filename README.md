@@ -56,7 +56,7 @@ DataScience_InternshipWeek1_SQL_Detective/
 
 ### 1. Clone the repository
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/mintusiva7-arch/DataScience-InternshipWeek1-SQL-Detective.git
 ```
 
 ### 2. Navigate to the project folder
