@@ -1,0 +1,10 @@
+book_id | title | units_sold
+----------------------------------------------------------------------
+103 | Machine Learning | 4
+101 | Python Programming | 4
+104 | Business Analytics | 3
+102 | Data Science Basics | 3
+108 | Digital Marketing | 3
+107 | SQL Mastery | 3
+106 | Mystery House | 2
+105 | The Silent Ocean | 2

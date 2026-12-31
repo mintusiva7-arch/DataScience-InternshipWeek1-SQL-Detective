@@ -1,0 +1,8 @@
+customer_name | total_spent | spending_rank
+----------------------------------------------------------------------
+Rahul Reddy | 4050.0 | 1
+Arjun Kumar | 4000.0 | 2
+Priya Sharma | 3400.0 | 3
+Vikram Singh | 1300.0 | 4
+Sneha Patel | 750.0 | 5
+Ananya Rao | 350.0 | 6

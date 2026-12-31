@@ -1,0 +1,11 @@
+book_id | title | category | units_sold
+----------------------------------------------------------------------
+109 | Cloud Computing | Technology | 0
+106 | Mystery House | Fiction | 2
+105 | The Silent Ocean | Fiction | 2
+104 | Business Analytics | Business | 3
+102 | Data Science Basics | Technology | 3
+108 | Digital Marketing | Business | 3
+107 | SQL Mastery | Technology | 3
+103 | Machine Learning | Technology | 4
+101 | Python Programming | Technology | 4

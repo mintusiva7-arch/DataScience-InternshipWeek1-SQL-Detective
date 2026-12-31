@@ -1,0 +1,12 @@
+order_id | customer_name | order_value
+----------------------------------------------------------------------
+1008 | Rahul Reddy | 2300.0
+1004 | Arjun Kumar | 1850.0
+1006 | Priya Sharma | 1850.0
+1003 | Rahul Reddy | 1750.0
+1001 | Arjun Kumar | 1600.0
+1002 | Priya Sharma | 1550.0
+1007 | Vikram Singh | 1300.0
+1005 | Sneha Patel | 750.0
+1010 | Arjun Kumar | 550.0
+1009 | Ananya Rao | 350.0
